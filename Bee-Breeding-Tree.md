@@ -1,1 +1,1 @@
-![BEES](BeeTree.svg)
+![BEES](https://github.com/Drakma/vacant-sky-3/blob/master/BeeTree.svg)
